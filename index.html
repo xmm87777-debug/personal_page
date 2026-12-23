@@ -12,7 +12,7 @@
     main { width:min(900px, calc(100% - 40px)); margin:64px auto; }
     header { border-bottom:2px solid var(--ink); padding-bottom:28px; }
     .eyebrow { font-size:12px; letter-spacing:.28em; color:var(--muted); }
-    h1 { font-size:clamp(38px,7vw,64px); letter-spacing:.12em; line-height:1.2; margin:14px 0 10px; font-weight:700; }
+    .profile-heading { display:flex; align-items:center; gap:24px; flex-wrap:wrap; }\n    .profile-photo { width:116px; height:116px; object-fit:cover; border:1px solid var(--ink); border-radius:50%; filter:grayscale(1); }\n    h1 { font-size:clamp(38px,7vw,64px); letter-spacing:.12em; line-height:1.2; margin:14px 0 10px; font-weight:700; }
     .subtitle { font-size:15px; letter-spacing:.12em; color:var(--muted); }
     .layout { display:grid; grid-template-columns: 1fr 1.6fr; gap:56px; padding-top:34px; }
     section { margin-bottom:32px; }
@@ -31,7 +31,7 @@
   <main>
     <header>
       <div class="eyebrow">CURRICULUM VITAE</div>
-      <h1>鐘岫妍</h1>
+      <div class="profile-heading"><img class="profile-photo" src="images/profile.jpg" alt="鐘岫妍的個人照片"><h1>鐘岫妍</h1></div>
       <div class="subtitle">個人履歷　／　PERSONAL PROFILE</div>
     </header>
     <div class="layout">
