@@ -18,10 +18,10 @@
     .subtitle { font-size:15px; letter-spacing:.12em; color:var(--muted); }
     .quote-wrap { perspective:800px; margin:28px 0 0; }
     .quote { margin:0; padding:18px 22px; border-left:3px solid var(--ink); background:#f5f5f5; font-size:clamp(16px,2.4vw,20px); font-weight:600; letter-spacing:.04em; }
-    .slide-fwd { -webkit-animation:slide-fwd .8s cubic-bezier(.25,.46,.45,.94) both; animation:slide-fwd .8s cubic-bezier(.25,.46,.45,.94) both; }
-    @-webkit-keyframes slide-fwd { 0% { -webkit-transform:translateZ(0); transform:translateZ(0); } 100% { -webkit-transform:translateZ(160px); transform:translateZ(160px); } }
-    @keyframes slide-fwd { 0% { -webkit-transform:translateZ(0); transform:translateZ(0); } 100% { -webkit-transform:translateZ(160px); transform:translateZ(160px); } }
-    @media (prefers-reduced-motion:reduce) { .slide-fwd { -webkit-animation:none; animation:none; } }
+    .slide-bck { -webkit-animation:slide-bck .8s cubic-bezier(.25,.46,.45,.94) both; animation:slide-bck .8s cubic-bezier(.25,.46,.45,.94) both; }
+    @-webkit-keyframes slide-bck { 0% { -webkit-transform:translateZ(0); transform:translateZ(0); } 100% { -webkit-transform:translateZ(-400px); transform:translateZ(-400px); } }
+    @keyframes slide-bck { 0% { -webkit-transform:translateZ(0); transform:translateZ(0); } 100% { -webkit-transform:translateZ(-400px); transform:translateZ(-400px); } }
+    @media (prefers-reduced-motion:reduce) { .slide-bck { -webkit-animation:none; animation:none; } }
     .layout { display:grid; grid-template-columns: 1fr 1.6fr; gap:56px; padding-top:34px; }
     section { margin-bottom:32px; }
     h2 { font-size:14px; letter-spacing:.2em; border-bottom:1px solid var(--ink); padding-bottom:9px; margin:0 0 16px; }
@@ -37,7 +37,7 @@
 </head>
 <body>
   <main>
-    <div class="quote-wrap"><blockquote class="quote slide-fwd">所謂堅持，不是永遠不累，而是累了仍知道自己為什麼出發。</blockquote></div>
+    <div class="quote-wrap"><blockquote class="quote slide-bck">所謂堅持，不是永遠不累，而是累了仍知道自己為什麼出發。</blockquote></div>
     <header>
       <div class="eyebrow">CURRICULUM VITAE</div>
       <div class="profile-heading"><img class="profile-photo" src="images/profile.jpg" alt="鐘岫妍的個人照片"><h1>鐘岫妍</h1></div>
